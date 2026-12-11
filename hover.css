@@ -1,11 +1,17 @@
 a, article img {
   transition: transform 0.15s ease, filter 0.15s ease, color 0.15s ease;
 }
+
 header a:hover, p a:hover {
   color: #bb9af7;
   text-shadow: 0 0 8px rgba(187, 154, 247, 0.5);
 }
-article a:hover img {
+
+article img {
+  image-rendering: pixelated; 
+}
+
+article img:hover {
   transform: translateY(-3px) scale(1.05);
   filter: brightness(1.2);
 }
